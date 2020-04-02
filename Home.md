@@ -40,7 +40,7 @@ _As a **Planner**, I want to **something** so that I can **plan activities in Pl
 > _Requirements that come from the application domain of the system that reflect the characteristics of that domain_
 
 ### Side Effects
-Results that are not necessarily functional requirements but would be the expected side effects of the project implementation.
+> Results that are not necessarily functional requirements but would be the expected side effects of the project implementation.
 
 # Software Specification
 

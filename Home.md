@@ -42,13 +42,42 @@ _As a **Resident**, I want to **to see comments by others** so that I can **up o
 
 > _Statements of services that the system should provide, how the system should react to particular inputs and how the system should behave in particular situation._
 
+* Ability to run the portal as a stand-alone application or embedded within other third-party websites 
+* Ability to visualise 3D models (project plans) in an interactive application via a web browser
+* Ability to comment directly in 3D environment based on pre-defined set of topics (such as Transport, Environment, Leisure, etc)
+* Ability to up or down vote comments already posted by other users
+* Ability to follow a pre-defined narrative by selecting pre-saved views
+* Ability to visualise the interface in immersive VR environment Mission Room
+* Ability to use the application as stand-alone portal or embedded within other websites
+* Ability to connect to the system via a REST API
+* Ability to process and analyse data via PowerBI 
+* Ability to present City-scale view, Area-view and Street-level view in 3D
+* Ability to visualise changes in 3D models via 3D Diff
+
 ## Non-functional Requirements
 
 > _Constraints on the services or functions offered by the system such as timing constraints, constraints on the development process, standards, etc._
 
+* Compliance with Gov Service Standard incl. testing for visually impaired users
+* Score A on the System Usability Scale questionnaire
+* Released under open source licence AGPL v3
+* Ability to support 1,000 concurrent users at any given time
+
+
+
 ## Domain Requirements
 
 > _Requirements that come from the application domain of the system that reflect the characteristics of that domain_
+
+* Custom portal developed on top of 3drepo.io to display 3D plans and collect comments from the public
+
+
+
+
+
+
+
+
 
 ### Side Effects
 > Results that are not necessarily functional requirements but would be the expected side effects of the project implementation.

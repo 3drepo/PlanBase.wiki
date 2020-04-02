@@ -26,3 +26,17 @@ This document lists the end-user requirements as well as individual system requi
 
 _As a **Planner**, I want to **something** so that I can **plan activities in PlanBase** 
 
+
+## Functional Requirements
+
+> _Statements of services that the system should provide, how the system should react to particular inputs and how the system should behave in particular situation._
+
+## Non-functional Requirements
+
+> _Constraints on the services or functions offered by the system such as timing constraints, constraints on the development process, standards, etc._
+
+## Domain Requirements
+
+> _Requirements that come from the application domain of the system that reflect the characteristics of that domain_
+
+

@@ -3,7 +3,6 @@
 
 (From http://www.inf.ed.ac.uk/teaching/courses/cs2/LectureNotes/CS2Ah/SoftEng/se02.pdf)
 
-The AEC Delta Mobility project aims to define a new middle-ware layer to support exchange of small incremental changes between AEC-specific software packages either locally or within the cloud. 
 
 This document lists the end-user requirements as well as individual system requirements to drive the software specification going forward.
 
@@ -13,10 +12,9 @@ This document lists the end-user requirements as well as individual system requi
 
 ## Actors
 1. Admin
-1. User (any user): Planner, Design Coordinator/Project Manager, Consultant/Engineer, Contractor, Architect, Field Operator
-1. Software Developer
-1. Observer (can see data but cannot commit)
-
+1. Planner
+1. Developer
+1. Member of public
 
 ## User Stories
 
@@ -27,5 +25,5 @@ This document lists the end-user requirements as well as individual system requi
 
 ### US1.1: Planner
 
-_As a **Planner**, I want to **associate planning activities to design objects** so that I can **plan activities in planning software** (e.g. Tilos, Primavera P6, Bentley Synchro, Microsoft Project, etc.)._
+_As a **Planner**, I want to **something** so that I can **plan activities in PlanBase** 
 

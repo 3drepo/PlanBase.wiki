@@ -13,7 +13,7 @@ This document lists the end-user requirements as well as individual system requi
 1. Admin
 1. Planner
 1. Developer
-1. Member of public
+1. Resident (member of public)
 
 ## User Stories
 

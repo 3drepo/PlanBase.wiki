@@ -22,9 +22,10 @@ This document lists the end-user requirements as well as individual system requi
 
 
 
-### US1.1: Planner
+### US1.1: Resident
 
-_As a **Planner**, I want to **something** so that I can **plan activities in PlanBase** 
+_As a **Resident**, I want to **to select a topic** so that I can **post a comment in PlanBase**._
+Topics represent a grouping of comments by type such as Healthcare, Transport, Education, etc.
 
 
 ## Functional Requirements

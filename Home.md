@@ -22,10 +22,20 @@ This document lists the end-user requirements as well as individual system requi
 
 
 
-### US1.1: Resident
+### Resident
 
-_As a **Resident**, I want to **to select a topic** so that I can **post a comment in PlanBase**._
-Topics represent a grouping of comments by type such as Healthcare, Transport, Education, etc.
+#### US1.1
+_As a **Resident**, I want to **to easily navigate in 3D** so that I can **freely examine the proposed development**._
+
+#### US1.2
+_As a **Resident**, I want to **select a topic pin** so that I can **place a comment in specific 3D location**._
+
+Topics represent grouping of comments by type such as Healthcare, Transport, Education, etc.
+
+#### US1.3
+_As a **Resident**, I want to **to see comments by others** so that I can **up or down vote them**._
+
+
 
 
 ## Functional Requirements

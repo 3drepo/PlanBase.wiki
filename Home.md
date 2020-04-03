@@ -40,6 +40,14 @@ _As a **Resident**, I want to **follow pre-defined views (areas of interest)** s
 
 Saved views is a built-in feature of 3D Repo.
 
+### Planner
+
+#### US2.1 - Must have
+_As a **Planner**, I want to **collect email of residents/respondents** so that I can **reach out to them later on**._
+
+#### US2.2 - Must have
+_As a **Planner**, I want to **collect post code of residents/respondents** so that I can **filter out responses**._
+
 
 ## Functional Requirements
 

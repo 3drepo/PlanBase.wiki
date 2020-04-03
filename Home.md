@@ -25,7 +25,7 @@ This document lists the end-user requirements as well as individual system requi
 ### Resident
 
 #### US1.1
-_As a **Resident**, I want to **to easily navigate in 3D** so that I can **freely examine the proposed development**._
+_As a **Resident**, I want to **easily navigate in 3D** so that I can **freely examine the proposed development**._
 
 #### US1.2
 _As a **Resident**, I want to **select a topic pin** so that I can **place a comment in specific 3D location**._
@@ -33,9 +33,12 @@ _As a **Resident**, I want to **select a topic pin** so that I can **place a com
 Topics represent grouping of comments by type such as Healthcare, Transport, Education, etc.
 
 #### US1.3
-_As a **Resident**, I want to **to see comments by others** so that I can **up or down vote them**._
+_As a **Resident**, I want to **see comments by others** so that I can **up or down vote them**._
 
+#### US1.4
+_As a **Resident**, I want to **follow pre-defined views (areas of interest)** so that I **don't have to navigate in 3D space manually**._
 
+Saved views is a built-in feature of 3D Repo.
 
 
 ## Functional Requirements

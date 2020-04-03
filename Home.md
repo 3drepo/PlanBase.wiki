@@ -56,6 +56,8 @@ Saved views is a built-in feature of 3D Repo.
 * Ability to process and analyse data via PowerBI 
 * Ability to present City-scale view, Area-view and Street-level view in 3D
 * Ability to visualise changes in 3D models via 3D Diff
+* Ability to collect email and postcode information from residents
+* Ability to collect optional demographic information from residents such as gender, ethnicity, employment status, etc.
 
 ## Non-functional Requirements
 

@@ -57,8 +57,10 @@ _As a **Planner**, I want to **export comments from Residents** so that I can **
 #### US2.5 - Must have
 _As a **Planner**, I want to **upload 3D models** so that I can **collect comments of Residents**._
 
-#### US2.6 - Must have
+#### US2.6 - Must have - DONE in 3drepo.io
 _As a **Planner**, I want to **moderate comments from Residents** so that I can **remove unsuitable language from the system**._
+
+Assuming Issues in 3D Repo are being used for commenting, although they cannot be deleted, they can be marked as Closed and thus filtered out of the default list.
 
 ## Functional Requirements
 

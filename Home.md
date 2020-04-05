@@ -43,22 +43,22 @@ Saved views is a built-in feature of 3D Repo.
 ### Planner
 
 #### US2.1 - Must have
-_As a **Planner**, I want to **collect email addresses of residents/respondents** so that I can **reach out to them later on**._
+_As a **Planner**, I want to **collect email addresses from Residents** so that I can **reach out to them later on**._
 
 #### US2.2 - Must have
-_As a **Planner**, I want to **collect post code of residents/respondents** so that I can **filter out responses**._
+_As a **Planner**, I want to **collect post code from Residents** so that I can **filter out responses**._
 
 #### US2.3 - Must have
-_As a **Planner**, I want to **collect comments of Residents** so that I can **conduct public consultation**._
+_As a **Planner**, I want to **collect comments from Residents** so that I can **conduct public consultation**._
 
 #### US2.4 - Must have
-_As a **Planner**, I want to **export comments of Residents** so that I can **make use of them in other software such as Excel**._
+_As a **Planner**, I want to **export comments from Residents** so that I can **make use of them in other software such as Excel**._
 
 #### US2.5 - Must have
 _As a **Planner**, I want to **upload 3D models** so that I can **collect comments of Residents**._
 
 #### US2.6 - Must have
-_As a **Planner**, I want to **moderate comments of Residents** so that I can **remove unsuitable language from the system**._
+_As a **Planner**, I want to **moderate comments from Residents** so that I can **remove unsuitable language from the system**._
 
 ## Functional Requirements
 

@@ -54,7 +54,7 @@ _As a **Planner**, I want to **collect comments from Residents** so that I can *
 #### US2.4 - Must have
 _As a **Planner**, I want to **export comments from Residents** so that I can **make use of them in other software such as Excel**._
 
-#### US2.5 - Must have
+#### US2.5 - Must have - DONE in 3drepo.io
 _As a **Planner**, I want to **upload 3D models** so that I can **collect comments of Residents**._
 
 #### US2.6 - Must have - DONE in 3drepo.io

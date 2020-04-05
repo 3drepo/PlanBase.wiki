@@ -64,6 +64,14 @@ _As a **Planner**, I want to **moderate comments from Residents** so that I can 
 
 Assuming Issues in 3D Repo are being used for commenting, although those cannot be deleted, they can be marked as Closed and thus filtered out of the default list.
 
+### Admin
+
+#### US3.1 - Must have - DONE in 3drepo.io
+_As an **Admin**, I want to **manage user permissions** so that I can **give access to Planners and/or Developers/Consultants**._
+
+
+
+
 ## Functional Requirements
 
 > _Statements of services that the system should provide, how the system should react to particular inputs and how the system should behave in particular situation._

@@ -64,7 +64,10 @@ _As a **Planner**, I want to **moderate comments from Residents** so that I can 
 
 Assuming Issues in 3D Repo are being used for commenting, although those cannot be deleted, they can be marked as Closed and thus filtered out of the default list.
 
-#### US2.7 - Could have
+#### US2.7 - Must have
+_As a **Planner**, I want to **set a project to active or inactive** so that I can **manage access of public to the system**._
+
+#### US2.8 - Could have
 _As a **Planner**, I want to **pre-define story-line narratives** so that I can **explain the proposed development to the Residents better**._
 
 ### Admin

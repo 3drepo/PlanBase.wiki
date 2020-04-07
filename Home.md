@@ -54,37 +54,42 @@ _As a **Resident**, I want to **click on bookmarked locations** so that I **can 
 ### Planner
 
 #### US2.1 - Must have
-_As a **Planner**, I want to **collect email addresses from Residents** so that I can **reach out to them later on**._
+_As a **Planner**, I want to **show Residents a narrative of the project** so that I can **give them a better understanding of the benefits and reasons behind this proposal before they form an opinion**._
 
 #### US2.2 - Must have
-_As a **Planner**, I want to **collect post code from Residents** so that I can **filter out responses**._
+_As a **Planner**, I want to **setup a set of questions for the Residents to answer** so that I can **collect quantiative feedback**._
 
 #### US2.3 - Must have
-_As a **Planner**, I want to **collect comments from Residents** so that I can **conduct public consultation**._
+_As a **Planner**, I want to **display 3D models of the project** so that I can **allow the Residents to visualise the concept better**._
 
 #### US2.4 - Must have
-_As a **Planner**, I want to **export comments from Residents** so that I can **make use of them in other software such as Excel**._
+_As a **Planner**, I want to **collect comments from Residents** so that I can **see what additional point of views they may have**._
 
-Assuming Issues in 3D Repo are being used for commenting, those can be exported in JSON or BCF formats already.
-
-#### US2.5 - Must have - DONE in 3drepo.io
-_As a **Planner**, I want to **upload 3D models** so that I can **collect comments of Residents**._
-
-#### US2.6 - Must have - DONE in 3drepo.io
-_As a **Planner**, I want to **moderate comments from Residents** so that I can **remove unsuitable language from the system**._
-
-Assuming Issues in 3D Repo are being used for commenting, although those cannot be deleted, they can be marked as Closed and thus filtered out of the default list.
-
-#### US2.7 - Must have
+#### US2.5 - Must have
 _As a **Planner**, I want to **set a project to active or inactive** so that I can **manage access of the Residents to the system**._
 
-#### US2.8 - Could have
-_As a **Planner**, I want to **pre-define story-line narratives** so that I can **explain the proposed development to the Residents better**._
+#### US2.6 - Must have
+_As a **Planner**, I want to **collect email addresses from Residents** so that I can **reach out to them later on**._
+
+#### US2.7 - Must have
+_As a **Planner**, I want to **collect post code from Residents** so that I can **filter out responses**._
+
+#### US2.8 - Must have
+_As a **Planner**, I want to **moderate comments from Residents** so that I can **remove unsuitable language and spam from the system**._
+
+#### US2.9 - Must have
+_As a **Planner**, I want to **export collected data in a raw format** so that I can **make use of them in other software such as Excel**._
+
+#### US2.10 - Must have
+_As a **Planner**, I want to **export collected data in a raw format** so that I can **make use of them in other software such as Excel**._
+
+#### US2.11 - Nice to have
+_As a **Planner**, I want to **direct Residents to a survey once they have finished their contributions** so that I can **gather further statistics of the demographic**._
 
 ### Admin
 
-#### US3.1 - Must have - DONE in 3drepo.io
-_As an **Admin**, I want to **manage user permissions** so that I can **give access to Planners and/or Developers/Consultants**._
+#### US3.1 
+_As an **Admin**, I want to **manage user permissions** so that I can **give access to Planners and/or Developers/Consultants to create their project on PlanBase**._
 
 
 
@@ -95,9 +100,9 @@ _As an **Admin**, I want to **manage user permissions** so that I can **give acc
 
 * Ability to run the portal as a stand-alone application or embedded within other third-party websites 
 * Ability to visualise 3D models (project plans) in an interactive application via a web browser
-* Ability to comment directly in 3D environment based on pre-defined set of topics (such as Transport, Environment, Leisure, etc)
+* Ability to comment directly in 3D environment based on predefined set of topics (such as Transport, Environment, Leisure, etc)
 * Ability to up or down vote comments already posted by other users
-* Ability to follow a pre-defined narrative by selecting pre-saved views
+* Ability to follow a predefined narrative.
 * Ability to visualise the interface in immersive VR environment Mission Room
 * Ability to use the application as stand-alone portal or embedded within other websites
 * Ability to connect to the system via a REST API

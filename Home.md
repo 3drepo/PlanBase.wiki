@@ -43,9 +43,12 @@ _As a **Resident**, I want to **mark a location of interest** so that I can **po
 _As a **Resident**, I want to **be able to comment freely** so that I can **write details of my concerns**._
 
 #### US1.5 - Must have
-_As a **Resident**, I want to **see comments by others** so that I can **up or down vote them**._
+_As a **Resident**, I want to **see comments by others** so that I can **see whether someone else have concerns around the same area**._
 
 #### US1.6 - Must have
+_As a **Resident**, I want to **be able to vote up/down another comment** so that I can **show support or disagreement with someone else's view**._
+
+#### US1.7 - Must have
 _As a **Resident**, I want to **click on bookmarked locations** so that I **can easily go to a certain landmark**._
 
 ### Planner

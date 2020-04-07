@@ -10,10 +10,17 @@ This document lists the end-user requirements as well as individual system requi
 > _User requirements are defined using natural language, tables and diagrams._
 
 ## Actors
-1. Admin
-1. Planner
-1. Developer/Consultant
-1. Resident (member of public)
+![](https://www.dropbox.com/s/u56dla5jt8almjh/Actors.PNG?raw=1)
+
+## User Journeys
+### Planner - setting up the project
+![](https://www.dropbox.com/s/qi7ulgfi0f0ohav/User%20Journey%20-%20Planner%201.PNG?raw=1)
+
+### Planner - managing the project
+![](https://www.dropbox.com/s/axzn92kqcr9zewp/User%20Journey%20-%20Planner%202.PNG?raw=1)
+
+### Resident - Navigating the content
+![](https://www.dropbox.com/s/gzvqv5nu30146yk/User%20Journey%20-%20Residents.PNG?raw=1)
 
 ## User Stories
 

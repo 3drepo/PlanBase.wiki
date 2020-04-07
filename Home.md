@@ -63,7 +63,7 @@ _As a **Planner**, I want to **setup a set of questions for the Residents to ans
 _As a **Planner**, I want to **display 3D models of the project** so that I can **allow the Residents to visualise the concept better**._
 
 #### US2.4 - Must have
-_As a **Planner**, I want to **collect comments from Residents** so that I can **see what additional point of views they may have**._
+_As a **Planner**, I want to **collect comments from Residents** so that I can **see what additional feedback they may have**._
 
 #### US2.5 - Must have
 _As a **Planner**, I want to **set a project to active or inactive** so that I can **manage access of the Residents to the system**._

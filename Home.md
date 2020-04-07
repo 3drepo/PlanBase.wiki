@@ -65,6 +65,9 @@ _As a **Planner**, I want to **display 3D models of the project** so that I can 
 #### US2.4 - Must have
 _As a **Planner**, I want to **collect comments from Residents** so that I can **see what additional feedback they may have**._
 
+#### US2.4 - Must have
+_As a **Planner**, I want to **let users select a type for their comments (Health, Transport, Well being etc)** so that I can **divide up the comments into different categories**._
+
 #### US2.5 - Must have
 _As a **Planner**, I want to **set a project to active or inactive** so that I can **manage access of the Residents to the system**._
 

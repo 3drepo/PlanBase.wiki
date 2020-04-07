@@ -31,7 +31,7 @@ This document lists the end-user requirements as well as individual system requi
 
 ### Resident
 #### US1.1 - Must have
-_As a **Resident**, I want to **see descriptions about the proposal** so that I can **have a good understand of the context of this proposal**._
+_As a **Resident**, I want to **see descriptions about the proposal** so that I can **have a good understand of the context of this project**._
 
 #### US1.2 - Must have
 _As a **Resident**, I want to **easily navigate in 3D** so that I can **freely examine the proposed development**._

@@ -30,6 +30,10 @@ This document lists the end-user requirements as well as individual system requi
 
 
 ### Resident
+
+#### US1.0 - Must have
+_As a **Resident**, I want to **see a landing page that tells me how do I go about in contributing** so that I know **how best to contribute towards the consultation**._
+
 #### US1.1 - Must have
 _As a **Resident**, I want to **see descriptions about the proposal** so that I can **have a good understand of the context of this project**._
 

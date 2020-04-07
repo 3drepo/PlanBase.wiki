@@ -65,28 +65,28 @@ _As a **Planner**, I want to **display 3D models of the project** so that I can 
 #### US2.4 - Must have
 _As a **Planner**, I want to **collect comments from Residents** so that I can **see what additional feedback they may have**._
 
-#### US2.4 - Must have
+#### US2.5 - Must have
 _As a **Planner**, I want to **let users select a type for their comments (Health, Transport, Well being etc)** so that I can **divide up the comments into different categories**._
 
-#### US2.5 - Must have
+#### US2.6 - Must have
 _As a **Planner**, I want to **set a project to active or inactive** so that I can **manage access of the Residents to the system**._
 
-#### US2.6 - Must have
+#### US2.7 - Must have
 _As a **Planner**, I want to **collect email addresses from Residents** so that I can **reach out to them later on**._
 
-#### US2.7 - Must have
+#### US2.8 - Must have
 _As a **Planner**, I want to **collect post code from Residents** so that I can **filter out responses**._
 
-#### US2.8 - Must have
-_As a **Planner**, I want to **moderate comments from Residents** so that I can **remove unsuitable language and spam from the system**._
-
 #### US2.9 - Must have
-_As a **Planner**, I want to **export collected data in a raw format** so that I can **make use of them in other software such as Excel**._
+_As a **Planner**, I want to **moderate comments from Residents** so that I can **remove unsuitable language and spam from the system**._
 
 #### US2.10 - Must have
 _As a **Planner**, I want to **export collected data in a raw format** so that I can **make use of them in other software such as Excel**._
 
-#### US2.11 - Nice to have
+#### US2.11 - Must have
+_As a **Planner**, I want to **export collected data in a raw format** so that I can **make use of them in other software such as Excel**._
+
+#### US2.12 - Nice to have
 _As a **Planner**, I want to **direct Residents to a survey once they have finished their contributions** so that I can **gather further statistics of the demographic**._
 
 ### Admin
